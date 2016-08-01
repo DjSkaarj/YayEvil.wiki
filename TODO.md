@@ -1,6 +1,5 @@
 * Texture class
-* config load
-* config save
+* Actor z-layers
 * string class
 * fmt library
 * overbright lighting (requires shaders)
