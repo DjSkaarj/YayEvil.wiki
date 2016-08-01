@@ -1,6 +1,6 @@
 * Texture class
 * Actor z-layers
-* string class
+* String class
 * fmt library
-* overbright lighting (requires shaders)
+* Overbright lighting (requires shaders)
 * GAMEPLAY
